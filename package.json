@@ -13,28 +13,28 @@
     "email": "email dev --dir ./src/infrastructure/email/templates"
   },
   "devDependencies": {
-    "@paralleldrive/cuid2": "^2.2.2",
-    "@types/bun": "^1.2.5",
-    "@types/react": "^19.0.10",
-    "drizzle-kit": "^0.30.5",
+    "@paralleldrive/cuid2": "^2.3.1",
+    "@types/bun": "~1.2.23",
+    "@types/react": "^19.3.4",
+    "drizzle-kit": "^0.31.11",
     "react-email": "^3.0.7"
   },
   "peerDependencies": {
-    "typescript": "^5.0.0"
+    "typescript": "^5.9.3"
   },
   "dependencies": {
     "@elysiajs/cookie": "^0.8.0",
-    "@elysiajs/cors": "^1.2.0",
-    "@elysiajs/jwt": "^1.2.0",
-    "@elysiajs/swagger": "^1.2.2",
+    "@elysiajs/cors": "~1.2.0",
+    "@elysiajs/jwt": "~1.2.0",
+    "@elysiajs/swagger": "~1.2.2",
     "@react-email/components": "^0.0.33",
-    "drizzle-orm": "^0.40.0",
-    "elysia": "^1.2.25",
-    "pino": "^9.6.0",
-    "postgres": "^3.4.5",
-    "react": "^19.0.0",
-    "react-dom": "^19.0.0",
-    "redis": "^4.7.0",
-    "resend": "^4.1.2"
+    "drizzle-orm": "^0.45.4",
+    "elysia": "~1.2.25",
+    "pino": "^9.14.0",
+    "postgres": "^3.4.11",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "redis": "^4.7.1",
+    "resend": "^4.8.0"
   }
 }

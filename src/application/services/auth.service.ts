@@ -62,7 +62,7 @@ export const authService = new Elysia({ name: 'Service.Auth' })
                     await emailService.sendOTPEmail(email, username, otp);
                     logger.info(`OTP email sent to ${email}`);
                 } catch (error) {
-                    logger.error('Error sending OTP email', { error, userId: user.id });
+                    logger.error({ error, userId: user.id }, 'Error sending OTP email');
 
                 }
             } else {
@@ -77,7 +77,7 @@ export const authService = new Elysia({ name: 'Service.Auth' })
                     await emailService.sendVerificationEmail(email, username, verificationToken);
                     logger.info(`Verification email sent to ${email}`);
                 } catch (error) {
-                    logger.error('Error sending verification email', { error, userId: user.id });
+                    logger.error({ error, userId: user.id }, 'Error sending verification email');
                 }
             }
 
@@ -144,7 +144,7 @@ export const authService = new Elysia({ name: 'Service.Auth' })
                 await emailService.sendOTPEmail(user.email, user.username, otp);
                 logger.info(`New OTP email sent to ${user.email}`);
             } catch (error) {
-                logger.error('Error sending OTP email', { error, userId: user.id });
+                logger.error({ error, userId: user.id }, 'Error sending OTP email');
                 throw new Error('Failed to send OTP email');
             }
 
@@ -196,7 +196,7 @@ export const authService = new Elysia({ name: 'Service.Auth' })
                     await emailService.sendOTPEmail(user.email, user.username, otp);
                     logger.info(`Password reset OTP sent to ${user.email}`);
                 } catch (error) {
-                    logger.error('Error sending password reset OTP', { error, userId: user.id });
+                    logger.error({ error, userId: user.id }, 'Error sending password reset OTP');
                     throw new Error('Failed to send password reset OTP');
                 }
             } else {
@@ -213,7 +213,7 @@ export const authService = new Elysia({ name: 'Service.Auth' })
                     await emailService.sendPasswordResetEmail(user.email, user.username, resetToken);
                     logger.info(`Password reset email sent to ${user.email}`);
                 } catch (error) {
-                    logger.error('Error sending password reset email', { error, userId: user.id });
+                    logger.error({ error, userId: user.id }, 'Error sending password reset email');
                     throw new Error('Failed to send password reset email');
                 }
             }

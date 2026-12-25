@@ -51,7 +51,7 @@ export const createRateLimiter = (options: RateLimiterOptions) => {
 
                 return { rateLimited: false };
             } catch (err) {
-                logger.error('Rate limiter error', { error: err });
+                logger.error({ error: err }, 'Rate limiter error');
                 return { rateLimited: false };
             }
         });
