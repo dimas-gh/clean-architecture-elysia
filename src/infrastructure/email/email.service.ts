@@ -36,11 +36,11 @@ export class EmailService {
 
             return { success: true, messageId: data.data?.id };
         } catch (error: any) {
-            logger.error('Error sending verification email', {
+            logger.error({
                 error: error.message,
                 name: error.name,
                 statusCode: error.statusCode
-            });
+            }, 'Error sending verification email');
             throw new Error('Failed to send verification email');
         }
     }
@@ -65,11 +65,11 @@ export class EmailService {
 
             return { success: true, messageId: data.data?.id };
         } catch (error: any) {
-            logger.error('Error sending password reset email', {
+            logger.error({
                 error: error.message,
                 name: error.name,
                 statusCode: error.statusCode
-            });
+            }, 'Error sending password reset email');
             throw new Error('Failed to send password reset email');
         }
     }
@@ -92,11 +92,11 @@ export class EmailService {
 
             return { success: true, messageId: data.data?.id };
         } catch (error: any) {
-            logger.error('Error sending OTP email', {
+            logger.error({
                 error: error.message,
                 name: error.name,
                 statusCode: error.statusCode
-            });
+            }, 'Error sending OTP email');
             throw new Error('Failed to send OTP email');
         }
     }
